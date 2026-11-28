@@ -85,7 +85,7 @@ const translations = {
     heroName: "Soy Sebastián",
     heroRole: "Desarrollador Full Stack",
     heroDescription: "Con más de 15 años de experiencia, creo aplicaciones web escalables, APIs y soluciones digitales que ayudan a las empresas a convertir sus ideas en productos exitosos.",
-    aboutDescription: "Soy Sebastián, desarrollador Full Stack con más de 15 años de experiencia creando sitios web, aplicaciones y soluciones digitales. Disfruto resolver problemas complejos, aprender nuevas tecnologías y crear productos confiables y fáciles de usar.",
+    aboutDescription: "Soy Sebastián, desarrollador Full Stack con más de 15 años de experiencia creando sitios web, aplicaciones y soluciones digitales. Disfruto resolver problemas complejos, aprender nuevas tecnologías y crear productos confiables y fáciles de usar.  Especialista en el desarrollo de ecosistemas basados en LLMs, flujos agénticos, arquitecturas RAG y Model Context Protocol (MCP), aplicando metodologías Spec-Driven Development (SDD) y herramientas de ingeniería asistida por IA (Claude, Codex). Sólida trayectoria liderando equipos y entregando productos críticos en empresas de alto tráfico como Mercado Libre, dominando stacks modernos con Go (Golang), Java, Python, TypeScript y React.",
     aiAutomation: "IA y Automatización",
   },
 } as const;
